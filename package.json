@@ -1,0 +1,53 @@
+{
+  "name": "korean-instagram-profile",
+  "version": "1.0.0",
+  "description": "인스타그램 공개 프로필과 게시물·릴스 정보를 조회하는 Node.js 라이브러리(비공식) | Unofficial client for public Instagram profile and post/reel data.",
+  "keywords": [
+    "korean",
+    "korea",
+    "instagram",
+    "instagram-profile",
+    "instagram-post",
+    "인스타그램",
+    "인스타프로필",
+    "인스타그램조회",
+    "릴스",
+    "인플루언서분석",
+    "공개프로필",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/instagram_profile?utm_source=npm&utm_medium=lib&utm_campaign=korean-instagram-profile",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-instagram-profile.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-instagram-profile/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
