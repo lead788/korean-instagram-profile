@@ -1,6 +1,6 @@
 {
   "name": "korean-instagram-profile",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "인스타그램 공개 프로필과 게시물·릴스 정보를 조회하는 Node.js 라이브러리(비공식) | Unofficial client for public Instagram profile and post/reel data.",
   "keywords": [
     "korean",
